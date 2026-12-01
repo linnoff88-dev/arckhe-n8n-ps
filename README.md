@@ -1,8 +1,8 @@
 ï»¿# n8n Powerhouse
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -464,7 +464,7 @@ const formatted = now.toFormat('yyyy-MM-dd');
 ## Estrutura de Arquivos
 
 ```
-n8n-ps/
+arckhe-n8n-ps/
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md                          # Este arquivo (portuguêÂªs)
 ê¢âÅê¢ââ¬ê¢ââ¬ README-EN.md                       # VersêÂ£o em inglêÂªs
 ê¢âÅê¢ââ¬ê¢ââ¬ INSTALL.md                         # Guia de instalaêÂ§êÂ£o (portuguêÂªs)
@@ -648,6 +648,6 @@ LicenêÂ§a MIT - Use livremente para seus projetos de automaêÂ§êÂ£
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
