@@ -1,41 +1,37 @@
-ï»¿# n8n Powerhouse
+[![arckhe-n8n-ps — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-n8n-ps/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# n8n Powerhouse
 
-
-**Transforme o Claude em um especialista em automaêÂ§êÂ£o n8n.** Construa, valide e implante workflows prontos para produêÂ§êÂ£o atravêÂ©s de conversas.
+**Transforme o Claude em um especialista em automação n8n.** Construa, valide e implante workflows prontos para produção através de conversas.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![n8n](https://img.shields.io/badge/n8n-Automation-orange)](https://n8n.io)
 [![Claude Code](https://img.shields.io/badge/Claude-Code-blue)](https://claude.ai/claude-code)
 
-> ê°Å¸â¡Â¬ê°Å¸â¡Â§ [English version](README-EN.md)
+> 🇬🇧 [English version](README-EN.md)
 
 ---
 
 ## O Problema
 
 Construir workflows no n8n normalmente requer:
-- Aprender as configuraêÂ§êÂµes e peculiaridades dos nodes do n8n
-- Entender quais nodes existem e como configurêÂ¡-los
-- Conhecer os padrêÂµes corretos para webhooks, APIs e bancos de dados
-- Debugar erros de sintaxe em expressêÂµes
-- Descobrir por que seu workflow nêÂ£o estêÂ¡ validando
+- Aprender as configurações e peculiaridades dos nodes do n8n
+- Entender quais nodes existem e como configurá-los
+- Conhecer os padrões corretos para webhooks, APIs e bancos de dados
+- Debugar erros de sintaxe em expressões
+- Descobrir por que seu workflow não está validando
 
 **E se o Claude simplesmente soubesse tudo isso?**
 
 ---
 
-## A SoluêÂ§êÂ£o
+## A Solução
 
-O n8n Powerhouse êÂ© um **framework de skills** que dêÂ¡ ao Claude expertise profunda em automaêÂ§êÂ£o n8n. Ele combina:
+O n8n Powerhouse é um **framework de skills** que dá ao Claude expertise profunda em automação n8n. Ele combina:
 
-1. **8 skills especializadas** - Conhecimento profundo sobre padrêÂµes, sintaxe e boas prêÂ¡ticas do n8n
-2. **IntegraêÂ§êÂ£o n8n MCP** - ConexêÂ£o direta com sua instêÂ¢ncia n8n para criar/editar/validar workflows
-3. **OrientaêÂ§êÂ£o para produêÂ§êÂ£o** - Conhecimento embutido sobre idempotêÂªncia, tratamento de erros e questêÂµes operacionais
+1. **8 skills especializadas** - Conhecimento profundo sobre padrões, sintaxe e boas práticas do n8n
+2. **Integração n8n MCP** - Conexão direta com sua instância n8n para criar/editar/validar workflows
+3. **Orientação para produção** - Conhecimento embutido sobre idempotência, tratamento de erros e questões operacionais
 
 ---
 
@@ -44,71 +40,71 @@ O n8n Powerhouse êÂ© um **framework de skills** que dêÂ¡ ao Claude exp
 ### Antes (sem o n8n Powerhouse)
 
 ```
-VocêÂª: Construa um workflow que sincronize pedidos do Shopify com meu CRM
+Você: Construa um workflow que sincronize pedidos do Shopify com meu CRM
 
-Claude: Posso ajudêÂ¡-lo a desenhar um workflow. VocêÂª precisaria de:
+Claude: Posso ajudá-lo a desenhar um workflow. Você precisaria de:
 1. Um node trigger do Shopify
-2. Alguma transformaêÂ§êÂ£o
+2. Alguma transformação
 3. Um node de CRM
 
-VocêÂª precisarêÂ¡ configurar isso no n8n...
-[Conselho genêÂ©rico, sem implementaêÂ§êÂ£o real]
+Você precisará configurar isso no n8n...
+[Conselho genérico, sem implementação real]
 ```
 
 ### Depois (com o n8n Powerhouse)
 
 ```
-VocêÂª: Construa um workflow que sincronize pedidos do Shopify com meu CRM
+Você: Construa um workflow que sincronize pedidos do Shopify com meu CRM
 
-Claude: Vou construir isso para vocêÂª. Deixe-me:
-1. Analisar seu stack ê¢â â Recomendando n8n puro (ambos têÂªm nodes OAuth)
-2. Aplicar padrêÂ£o de processamento de webhook com idempotêÂªncia
-3. Criar o workflow na sua instêÂ¢ncia n8n...
+Claude: Vou construir isso para você. Deixe-me:
+1. Analisar seu stack → Recomendando n8n puro (ambos têm nodes OAuth)
+2. Aplicar padrão de processamento de webhook com idempotência
+3. Criar o workflow na sua instância n8n...
 
-ê¢Åâ¦ Workflow criado: "Shopify Order ê¢â â Zoho CRM + Slack"
+✅ Workflow criado: "Shopify Order → Zoho CRM + Slack"
    ID: BbRLnEFYH9f4T6Jr
    URL: https://sua-instancia.app.n8n.cloud/workflow/BbRLnEFYH9f4T6Jr
 
-PrêÂ³ximos passos:
+Próximos passos:
 1. Adicione suas credenciais do Shopify e Zoho
 2. Ative o workflow
 ```
 
-**O Claude realmente constrêÂ³i e implanta o workflow.**
+**O Claude realmente constrói e implanta o workflow.**
 
 ---
 
-## O Que SêÂ£o Skills do Claude Code?
+## O Que São Skills do Claude Code?
 
-[Claude Code](https://claude.ai/claude-code) êÂ© a ferramenta CLI da Anthropic para trabalhar com Claude no seu terminal. **Skills** sêÂ£o coleêÂ§êÂµes de arquivos markdown que dêÂ£o ao Claude conhecimento especializado.
+[Claude Code](https://claude.ai/claude-code) é a ferramenta CLI da Anthropic para trabalhar com Claude no seu terminal. **Skills** são coleções de arquivos markdown que dão ao Claude conhecimento especializado.
 
-Quando vocêÂª coloca skills em `.claude/skills/`, o Claude as lêÂª e ganha essa expertise. O n8n Powerhouse fornece 8 skills (~25.000 palavras de conhecimento sobre n8n) cobrindo:
+Quando você coloca skills em `.claude/skills/`, o Claude as lê e ganha essa expertise. O n8n Powerhouse fornece 8 skills (~25.000 palavras de conhecimento sobre n8n) cobrindo:
 
-- DecisêÂµes de arquitetura
-- PadrêÂµes de workflow
-- ConfiguraêÂ§êÂ£o de nodes
-- Sintaxe de cêÂ³digo
-- Debug de expressêÂµes
-- ValidaêÂ§êÂ£o
+- Decisões de arquitetura
+- Padrões de workflow
+- Configuração de nodes
+- Sintaxe de código
+- Debug de expressões
+- Validação
 
 ---
 
-## O Que êÂ© o n8n MCP?
+## O Que é o n8n MCP?
 
-[MCP (Model Context Protocol)](https://modelcontextprotocol.io/) permite que o Claude use ferramentas externas. O [n8n MCP](https://www.npmjs.com/package/n8n-mcp) dêÂ¡ ao Claude ferramentas para:
+[MCP (Model Context Protocol)](https://modelcontextprotocol.io/) permite que o Claude use ferramentas externas. O [n8n MCP](https://www.npmjs.com/package/n8n-mcp) dá ao Claude ferramentas para:
 
 - **Pesquisar** nodes e templates
-- **Criar** workflows na sua instêÂ¢ncia n8n
+- **Criar** workflows na sua instância n8n
 - **Atualizar** workflows existentes
-- **Validar** configuraêÂ§êÂµes
+- **Validar** configurações
 - **Disparar** workflows via webhook
-- **Listar** execuêÂ§êÂµes e debugar
+- **Listar** execuções e debugar
 
 Juntos, skills + MCP = Claude pode **conhecer** n8n E **fazer** n8n.
 
 ---
 
-## InêÂ­cio RêÂ¡pido
+## Início Rápido
 
 ### 1. Instalar o n8n MCP
 
@@ -122,12 +118,12 @@ claude mcp add n8n-mcp-api \
   -- npx -y n8n-mcp
 ```
 
-**Obtenha sua chave API:** Dashboard do n8n ê¢â â Settings ê¢â â API ê¢â â Create API Key
+**Obtenha sua chave API:** Dashboard do n8n → Settings → API → Create API Key
 
-### 2. Clonar Este RepositêÂ³rio
+### 2. Clonar Este Repositório
 
 ```bash
-git clone https://github.com/linnoff88-dev/n8n-ps.git
+git clone https://github.com/linnoff88-dev/arckhe-n8n-ps.git
 cd n8n-ps
 ```
 
@@ -143,114 +139,114 @@ Pronto. O Claude agora tem expertise completa em n8n.
 
 ## Exemplos do Mundo Real
 
-### Exemplo 1: AutomaêÂ§êÂ£o de E-commerce
+### Exemplo 1: Automação de E-commerce
 
 ```
-VocêÂª: Eu tenho uma loja Shopify e uso Zoho CRM. Quando alguêÂ©m faz um pedido,
+Você: Eu tenho uma loja Shopify e uso Zoho CRM. Quando alguém faz um pedido,
       quero sincronizar o cliente no Zoho e notificar minha equipe no Slack.
 
 Claude: Vou analisar seu stack e construir isso...
 
 [Claude usa n8n-workflow-architect para analisar]
-ê¢â â Shopify: OAuth, node trigger nativo ê¢Åâ
-ê¢â â Zoho CRM: OAuth, node nativo ê¢Åâ
-ê¢â â Slack: OAuth, node nativo ê¢Åâ
-ê¢â â RecomendaêÂ§êÂ£o: n8n puro (todos os serviêÂ§os suportados)
-ê¢â â PadrêÂ£o: Processamento de Webhook com idempotêÂªncia
+→ Shopify: OAuth, node trigger nativo ✓
+→ Zoho CRM: OAuth, node nativo ✓
+→ Slack: OAuth, node nativo ✓
+→ Recomendação: n8n puro (todos os serviços suportados)
+→ Padrão: Processamento de Webhook com idempotência
 
 [Claude usa n8n MCP para criar workflow]
-ê¢â â Criado: Shopify Order ê¢â â Zoho CRM + Slack
-ê¢â â Inclui: PrevenêÂ§êÂ£o de duplicatas (verificar email antes de criar)
-ê¢â â Inclui: Tratamento de erros
-ê¢â â Inclui: NotificaêÂ§êÂ£o Slack com detalhes do pedido
+→ Criado: Shopify Order → Zoho CRM + Slack
+→ Inclui: Prevenção de duplicatas (verificar email antes de criar)
+→ Inclui: Tratamento de erros
+→ Inclui: Notificação Slack com detalhes do pedido
 
-Aqui estêÂ¡ seu workflow: [link]
+Aqui está seu workflow: [link]
 ```
 
-### Exemplo 2: SeleêÂ§êÂ£o de Ferramenta
+### Exemplo 2: Seleção de Ferramenta
 
 ```
-VocêÂª: Devo usar n8n ou Python para processar 50.000 registros de clientes diariamente?
+Você: Devo usar n8n ou Python para processar 50.000 registros de clientes diariamente?
 
 Claude: [Usa n8n-workflow-architect/tool-selection-matrix.md]
 
-Para 50.000 registros, recomendo uma **abordagem hêÂ­brida**:
+Para 50.000 registros, recomendo uma **abordagem híbrida**:
 
 Use n8n para:
 - Disparo (schedule trigger)
-- AutenticaêÂ§êÂ£o (se APIs precisarem de OAuth)
-- NotificaêÂ§êÂµes (alertas no Slack)
+- Autenticação (se APIs precisarem de OAuth)
+- Notificações (alertas no Slack)
 
 Use Python para:
-- O processamento real de dados (>5.000 registros êÂ© o limite)
-- Streaming eficiente de memêÂ³ria
-- TransformaêÂ§êÂµes complexas
+- O processamento real de dados (>5.000 registros é o limite)
+- Streaming eficiente de memória
+- Transformações complexas
 
 Arquitetura:
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ     ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ     ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-ê¢ââ n8n         ê¢ââ     ê¢ââ Python      ê¢ââ     ê¢ââ n8n         ê¢ââ
-ê¢ââ (Schedule)  ê¢ââ ê¢ââ¬ê¢ââ¬ê¢âÂº ê¢ââ (Process)   ê¢ââ ê¢ââ¬ê¢ââ¬ê¢âÂº ê¢ââ (Notify)    ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË     ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË     ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
+┌─────────────┐     ┌─────────────┐     ┌─────────────┐
+│ n8n         │     │ Python      │     │ n8n         │
+│ (Schedule)  │ ──► │ (Process)   │ ──► │ (Notify)    │
+└─────────────┘     └─────────────┘     └─────────────┘
 
-Por que nêÂ£o n8n puro?
-- n8n roda em Node.js com limites de memêÂ³ria
+Por que não n8n puro?
+- n8n roda em Node.js com limites de memória
 - 50k registros provavelmente travaria ou daria timeout
 - Python pode fazer streaming/chunks eficientemente
 ```
 
-### Exemplo 3: Debugando ExpressêÂµes
+### Exemplo 3: Debugando Expressões
 
 ```
-VocêÂª: Minha expressêÂ£o nêÂ£o estêÂ¡ funcionando: {{ $json.email }}
+Você: Minha expressão não está funcionando: {{ $json.email }}
       O webhook envia {"body": {"email": "test@example.com"}}
 
 Claude: [Usa n8n-expression-syntax/COMMON_MISTAKES.md]
 
-Encontrei o problema! Dados do webhook estêÂ£o aninhados em `body`.
+Encontrei o problema! Dados do webhook estão aninhados em `body`.
 
-ê¢ÂÅ Errado: {{ $json.email }}
-ê¢Åâ¦ Correto: {{ $json.body.email }}
+❌ Errado: {{ $json.email }}
+✅ Correto: {{ $json.body.email }}
 
 O node de webhook encapsula o payload:
 {
   "headers": {...},
-  "body": {           ê¢â Â Seus dados estêÂ£o aqui
+  "body": {           ← Seus dados estão aqui
     "email": "test@example.com"
   }
 }
 ```
 
-### Exemplo 4: ProntidêÂ£o para ProduêÂ§êÂ£o
+### Exemplo 4: Prontidão para Produção
 
 ```
-VocêÂª: Estou prestes a implantar meu workflow de webhook do Stripe. O que devo verificar?
+Você: Estou prestes a implantar meu workflow de webhook do Stripe. O que devo verificar?
 
 Claude: [Usa n8n-workflow-architect/production-readiness.md]
 
-Checklist prêÂ©-implantaêÂ§êÂ£o para webhooks de pagamento:
+Checklist pré-implantação para webhooks de pagamento:
 
-ê¢âÂ¡ SeguranêÂ§a
+□ Segurança
   - Verificar assinaturas de webhook do Stripe (node Code)
-  - Rejeitar assinaturas invêÂ¡lidas imediatamente
+  - Rejeitar assinaturas inválidas imediatamente
 
-ê¢âÂ¡ IdempotêÂªncia
+□ Idempotência
   - Armazenar IDs de eventos processados
   - Verificar antes de processar: SELECT 1 FROM processed_events WHERE event_id = $1
-  - Pular se jêÂ¡ processado
+  - Pular se já processado
 
-ê¢âÂ¡ Tratamento de Erros
-  - Workflow de Error Trigger ê¢â â Slack #alerts
+□ Tratamento de Erros
+  - Workflow de Error Trigger → Slack #alerts
   - Registrar todas as falhas com contexto
 
-ê¢âÂ¡ Tempo de Resposta
+□ Tempo de Resposta
   - Usar responseMode: "onReceived" (confirmar para o Stripe imediatamente)
-  - Processar de forma assêÂ­ncrona (Stripe tenta novamente em respostas lentas)
+  - Processar de forma assíncrona (Stripe tenta novamente em respostas lentas)
 
-ê¢âÂ¡ Testes
+□ Testes
   - Usar modo de teste do Stripe
   - Verificar com Stripe CLI: stripe trigger payment_intent.succeeded
 
-Quer que eu adicione esses padrêÂµes ao seu workflow?
+Quer que eu adicione esses padrões ao seu workflow?
 ```
 
 ---
@@ -258,144 +254,144 @@ Quer que eu adicione esses padrêÂµes ao seu workflow?
 ## Arquitetura
 
 ```
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-ê¢ââ                         REQUISIêâ¡êÆO DO USUêÂRIO                            ê¢ââ
-ê¢ââ         "Preciso automatizar X com Shopify, HubSpot e IA"               ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
-                                    ê¢ââ
-                                    ê¢âÂ¼
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-ê¢ââ                      CAMADA DE PLANEJAMENTO                              ê¢ââ
-ê¢ââ  ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ  ê¢ââ
-ê¢ââ  ê¢ââ                    n8n-workflow-architect                          ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ  ê¢â¬Â¢ Analisar stack de negêÂ³cios (Shopify, Zoho, HubSpot, etc.)      ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ  ê¢â¬Â¢ Decidir: n8n vs Python vs HêÂ­brido                               ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ  ê¢â¬Â¢ Avaliar requisitos de prontidêÂ£o para produêÂ§êÂ£o                   ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË  ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
-                                    ê¢ââ
-                    ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¼ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-                    ê¢âÂ¼               ê¢âÂ¼               ê¢âÂ¼
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-ê¢ââ                    CAMADA DE IMPLEMENTAêâ¡êÆO                               ê¢ââ
-ê¢ââ  ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ  ê¢ââ
-ê¢ââ  ê¢ââ n8n-workflow-       ê¢ââ ê¢ââ n8n-node-           ê¢ââ ê¢ââ n8n-mcp-tools-    ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ patterns            ê¢ââ ê¢ââ configuration       ê¢ââ ê¢ââ expert            ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ                     ê¢ââ ê¢ââ                     ê¢ââ ê¢ââ                   ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ ê¢â¬Â¢ Processam. webhookê¢ââ ê¢ââ ê¢â¬Â¢ Config. de nodes  ê¢ââ ê¢ââ ê¢â¬Â¢ SeleêÂ§êÂ£o de tool ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ ê¢â¬Â¢ IntegraêÂ§êÂ£o API    ê¢ââ ê¢ââ ê¢â¬Â¢ Depend. de props  ê¢ââ ê¢ââ ê¢â¬Â¢ Ajuda parêÂ¢metrosê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ ê¢â¬Â¢ Ops de banco      ê¢ââ ê¢ââ ê¢â¬Â¢ Config. de auth   ê¢ââ ê¢ââ ê¢â¬Â¢ PadrêÂµes MCP     ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ ê¢â¬Â¢ Workflows IA      ê¢ââ ê¢ââ ê¢â¬Â¢ Config. operaêÂ§êÂ£o  ê¢ââ ê¢ââ                   ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ ê¢â¬Â¢ Tarefas agendadas ê¢ââ ê¢ââ                     ê¢ââ ê¢ââ                   ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË  ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
-                                    ê¢ââ
-                    ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ¼ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-                    ê¢âÂ¼               ê¢âÂ¼               ê¢âÂ¼
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-ê¢ââ                      CAMADA DE CêâDIGO E SINTAXE                          ê¢ââ
-ê¢ââ  ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ  ê¢ââ
-ê¢ââ  ê¢ââ n8n-code-           ê¢ââ ê¢ââ n8n-code-           ê¢ââ ê¢ââ n8n-expression-   ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ javascript          ê¢ââ ê¢ââ python              ê¢ââ ê¢ââ syntax            ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ                     ê¢ââ ê¢ââ                     ê¢ââ ê¢ââ                   ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ ê¢â¬Â¢ $input/$json      ê¢ââ ê¢ââ ê¢â¬Â¢ _input/_json      ê¢ââ ê¢ââ ê¢â¬Â¢ sintaxe {{ }}   ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ ê¢â¬Â¢ uso de $helpers   ê¢ââ ê¢ââ ê¢â¬Â¢ Biblioteca padrêÂ£o ê¢ââ ê¢ââ ê¢â¬Â¢ acesso $json    ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ ê¢â¬Â¢ manejo DateTime   ê¢ââ ê¢ââ ê¢â¬Â¢ Limites Python    ê¢ââ ê¢ââ ê¢â¬Â¢ refs $node      ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË  ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
-                                    ê¢ââ
-                                    ê¢âÂ¼
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-ê¢ââ                      CAMADA DE VALIDAêâ¡êÆO                                 ê¢ââ
-ê¢ââ  ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ  ê¢ââ
-ê¢ââ  ê¢ââ                    n8n-validation-expert                           ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ  ê¢â¬Â¢ Interpretar erros de validaêÂ§êÂ£o ê¢â¬Â¢ Corrigir problemas comuns      ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââ  ê¢â¬Â¢ Perfis de validaêÂ§êÂ£o ê¢â¬Â¢ Checklist prêÂ©-implantaêÂ§êÂ£o                 ê¢ââ  ê¢ââ
-ê¢ââ  ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË  ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
-                                    ê¢ââ
-                                    ê¢âÂ¼
-ê¢âÅê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âÂ
-ê¢ââ                         FERRAMENTAS n8n MCP                              ê¢ââ
-ê¢ââ                                                                          ê¢ââ
-ê¢ââ  Descoberta            Gerenc. Workflow        ValidaêÂ§êÂ£o                 ê¢ââ
-ê¢ââ  ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬     ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬     ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬       ê¢ââ
-ê¢ââ  ê¢â¬Â¢ search_nodes        ê¢â¬Â¢ n8n_create_workflow  ê¢â¬Â¢ validate_workflow        ê¢ââ
-ê¢ââ  ê¢â¬Â¢ get_node_info       ê¢â¬Â¢ n8n_update_workflow  ê¢â¬Â¢ validate_node_operation  ê¢ââ
-ê¢ââ  ê¢â¬Â¢ list_nodes          ê¢â¬Â¢ n8n_get_workflow     ê¢â¬Â¢ validate_expressions     ê¢ââ
-ê¢ââ  ê¢â¬Â¢ list_ai_tools       ê¢â¬Â¢ n8n_list_workflows   ê¢â¬Â¢ validate_connections     ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢ââ¬ê¢âË
+┌─────────────────────────────────────────────────────────────────────────┐
+│                         REQUISIÇÃO DO USUÁRIO                            │
+│         "Preciso automatizar X com Shopify, HubSpot e IA"               │
+└─────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────┐
+│                      CAMADA DE PLANEJAMENTO                              │
+│  ┌───────────────────────────────────────────────────────────────────┐  │
+│  │                    n8n-workflow-architect                          │  │
+│  │  • Analisar stack de negócios (Shopify, Zoho, HubSpot, etc.)      │  │
+│  │  • Decidir: n8n vs Python vs Híbrido                               │  │
+│  │  • Avaliar requisitos de prontidão para produção                   │  │
+│  └───────────────────────────────────────────────────────────────────┘  │
+└─────────────────────────────────────────────────────────────────────────┘
+                                    │
+                    ┌───────────────┼───────────────┐
+                    ▼               ▼               ▼
+┌─────────────────────────────────────────────────────────────────────────┐
+│                    CAMADA DE IMPLEMENTAÇÃO                               │
+│  ┌─────────────────────┐ ┌─────────────────────┐ ┌───────────────────┐  │
+│  │ n8n-workflow-       │ │ n8n-node-           │ │ n8n-mcp-tools-    │  │
+│  │ patterns            │ │ configuration       │ │ expert            │  │
+│  │                     │ │                     │ │                   │  │
+│  │ • Processam. webhook│ │ • Config. de nodes  │ │ • Seleção de tool │  │
+│  │ • Integração API    │ │ • Depend. de props  │ │ • Ajuda parâmetros│  │
+│  │ • Ops de banco      │ │ • Config. de auth   │ │ • Padrões MCP     │  │
+│  │ • Workflows IA      │ │ • Config. operação  │ │                   │  │
+│  │ • Tarefas agendadas │ │                     │ │                   │  │
+│  └─────────────────────┘ └─────────────────────┘ └───────────────────┘  │
+└─────────────────────────────────────────────────────────────────────────┘
+                                    │
+                    ┌───────────────┼───────────────┐
+                    ▼               ▼               ▼
+┌─────────────────────────────────────────────────────────────────────────┐
+│                      CAMADA DE CÓDIGO E SINTAXE                          │
+│  ┌─────────────────────┐ ┌─────────────────────┐ ┌───────────────────┐  │
+│  │ n8n-code-           │ │ n8n-code-           │ │ n8n-expression-   │  │
+│  │ javascript          │ │ python              │ │ syntax            │  │
+│  │                     │ │                     │ │                   │  │
+│  │ • $input/$json      │ │ • _input/_json      │ │ • sintaxe {{ }}   │  │
+│  │ • uso de $helpers   │ │ • Biblioteca padrão │ │ • acesso $json    │  │
+│  │ • manejo DateTime   │ │ • Limites Python    │ │ • refs $node      │  │
+│  └─────────────────────┘ └─────────────────────┘ └───────────────────┘  │
+└─────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────┐
+│                      CAMADA DE VALIDAÇÃO                                 │
+│  ┌───────────────────────────────────────────────────────────────────┐  │
+│  │                    n8n-validation-expert                           │  │
+│  │  • Interpretar erros de validação • Corrigir problemas comuns      │  │
+│  │  • Perfis de validação • Checklist pré-implantação                 │  │
+│  └───────────────────────────────────────────────────────────────────┘  │
+└─────────────────────────────────────────────────────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────┐
+│                         FERRAMENTAS n8n MCP                              │
+│                                                                          │
+│  Descoberta            Gerenc. Workflow        Validação                 │
+│  ─────────────────     ──────────────────     ────────────────────       │
+│  • search_nodes        • n8n_create_workflow  • validate_workflow        │
+│  • get_node_info       • n8n_update_workflow  • validate_node_operation  │
+│  • list_nodes          • n8n_get_workflow     • validate_expressions     │
+│  • list_ai_tools       • n8n_list_workflows   • validate_connections     │
+└─────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
 ## As 8 Skills
 
-| Skill | PropêÂ³sito | DecisêÂ£o Chave |
+| Skill | Propósito | Decisão Chave |
 |-------|-----------|---------------|
-| **n8n-workflow-architect** | Planejamento estratêÂ©gico | "Devo usar n8n ou Python?" |
-| **n8n-workflow-patterns** | PadrêÂµes de implementaêÂ§êÂ£o | "Qual êÂ© o padrêÂ£o certo para webhooks?" |
-| **n8n-node-configuration** | ConfiguraêÂ§êÂ£o de nodes | "Quais campos esse node precisa?" |
-| **n8n-mcp-tools-expert** | OrientaêÂ§êÂ£o MCP | "Qual ferramenta MCP devo usar?" |
+| **n8n-workflow-architect** | Planejamento estratégico | "Devo usar n8n ou Python?" |
+| **n8n-workflow-patterns** | Padrões de implementação | "Qual é o padrão certo para webhooks?" |
+| **n8n-node-configuration** | Configuração de nodes | "Quais campos esse node precisa?" |
+| **n8n-mcp-tools-expert** | Orientação MCP | "Qual ferramenta MCP devo usar?" |
 | **n8n-code-javascript** | Nodes Code em JS | "Como acesso $json no Code?" |
-| **n8n-code-python** | Nodes Code em Python | "Quais mêÂ³dulos Python estêÂ£o disponêÂ­veis?" |
-| **n8n-expression-syntax** | Debug de expressêÂµes | "Por que minha expressêÂ£o nêÂ£o funciona?" |
-| **n8n-validation-expert** | CorreêÂ§êÂ£o de erros | "O que esse erro de validaêÂ§êÂ£o significa?" |
+| **n8n-code-python** | Nodes Code em Python | "Quais módulos Python estão disponíveis?" |
+| **n8n-expression-syntax** | Debug de expressões | "Por que minha expressão não funciona?" |
+| **n8n-validation-expert** | Correção de erros | "O que esse erro de validação significa?" |
 
 ### Detalhes das Skills
 
 <details>
-<summary><strong>n8n-workflow-architect</strong> - Planejamento estratêÂ©gico</summary>
+<summary><strong>n8n-workflow-architect</strong> - Planejamento estratégico</summary>
 
 **Quando o Claude usa isso:**
-- Iniciando um novo projeto de automaêÂ§êÂ£o
-- Decidindo entre n8n, Python ou hêÂ­brido
-- Avaliando prontidêÂ£o para produêÂ§êÂ£o
+- Iniciando um novo projeto de automação
+- Decidindo entre n8n, Python ou híbrido
+- Avaliando prontidão para produção
 
 **Arquivos principais:**
-- `SKILL.md` - Framework de decisêÂ£o
-- `tool-selection-matrix.md` - CritêÂ©rios n8n vs Python (OAuth, volume, complexidade)
+- `SKILL.md` - Framework de decisão
+- `tool-selection-matrix.md` - Critérios n8n vs Python (OAuth, volume, complexidade)
 - `business-stack-analysis.md` - Guias de compatibilidade SaaS
-- `production-readiness.md` - Checklist prêÂ©-lanêÂ§amento
+- `production-readiness.md` - Checklist pré-lançamento
 
-**CritêÂ©rios de decisêÂ£o:**
+**Critérios de decisão:**
 | Use n8n quando | Use Python quando |
 |----------------|-------------------|
-| OAuth necessêÂ¡rio | >5.000 registros |
-| Mantenedores nêÂ£o-têÂ©cnicos | >20MB arquivos |
-| Esperas de vêÂ¡rios dias | Algoritmos complexos |
-| IntegraêÂ§êÂµes padrêÂ£o | IA de ponta |
+| OAuth necessário | >5.000 registros |
+| Mantenedores não-técnicos | >20MB arquivos |
+| Esperas de vários dias | Algoritmos complexos |
+| Integrações padrão | IA de ponta |
 
 </details>
 
 <details>
-<summary><strong>n8n-workflow-patterns</strong> - PadrêÂµes de implementaêÂ§êÂ£o</summary>
+<summary><strong>n8n-workflow-patterns</strong> - Padrões de implementação</summary>
 
-**Os 5 padrêÂµes principais:**
+**Os 5 padrões principais:**
 
-1. **Processamento de Webhook** - Receber HTTP ê¢â â Processar ê¢â â Responder
-   - Webhooks do Stripe, envios de formulêÂ¡rio, integraêÂ§êÂµes de chat
+1. **Processamento de Webhook** - Receber HTTP → Processar → Responder
+   - Webhooks do Stripe, envios de formulário, integrações de chat
 
-2. **IntegraêÂ§êÂ£o de API HTTP** - Buscar APIs ê¢â â Transformar ê¢â â Armazenar
-   - SincronizaêÂ§êÂ£o de dados, agregaêÂ§êÂ£o de API, enriquecimento
+2. **Integração de API HTTP** - Buscar APIs → Transformar → Armazenar
+   - Sincronização de dados, agregação de API, enriquecimento
 
-3. **OperaêÂ§êÂµes de Banco de Dados** - Ler/Escrever/Sincronizar bancos
-   - ETL, migraêÂ§êÂµes, backups
+3. **Operações de Banco de Dados** - Ler/Escrever/Sincronizar bancos
+   - ETL, migrações, backups
 
-4. **Workflow de Agente IA** - IA com ferramentas e memêÂ³ria
-   - Chatbots, geraêÂ§êÂ£o de conteêÂºdo, anêÂ¡lise
+4. **Workflow de Agente IA** - IA com ferramentas e memória
+   - Chatbots, geração de conteúdo, análise
 
-5. **Tarefas Agendadas** - AutomaêÂ§êÂ£o recorrente
-   - RelatêÂ³rios diêÂ¡rios, limpeza, monitoramento
+5. **Tarefas Agendadas** - Automação recorrente
+   - Relatórios diários, limpeza, monitoramento
 
 </details>
 
 <details>
-<summary><strong>n8n-node-configuration</strong> - ConfiguraêÂ§êÂ£o de nodes</summary>
+<summary><strong>n8n-node-configuration</strong> - Configuração de nodes</summary>
 
 **Conceitos principais:**
-- **Consciente de operaêÂ§êÂ£o:** OperaêÂ§êÂµes diferentes precisam de campos diferentes
-- **DependêÂªncias de propriedade:** Campos mostram/escondem baseado em outros valores
+- **Consciente de operação:** Operações diferentes precisam de campos diferentes
+- **Dependências de propriedade:** Campos mostram/escondem baseado em outros valores
 - **Descoberta progressiva:** Comece com essenciais, adicione complexidade
 
 **Exemplo:** Node do Slack
@@ -421,7 +417,7 @@ const firstItem = $json;
 // Referenciar outros nodes
 const prevData = $node["Previous Node"].json;
 
-// RequisiêÂ§êÂµes HTTP (embutido)
+// Requisições HTTP (embutido)
 const response = await $helpers.httpRequest({
   method: 'GET',
   url: 'https://api.example.com/data'
@@ -435,22 +431,22 @@ const formatted = now.toFormat('yyyy-MM-dd');
 </details>
 
 <details>
-<summary><strong>n8n-expression-syntax</strong> - Debug de expressêÂµes</summary>
+<summary><strong>n8n-expression-syntax</strong> - Debug de expressões</summary>
 
 **Erros comuns:**
 
-| Errado | Correto | Por quêÂª |
+| Errado | Correto | Por quê |
 |--------|---------|---------|
-| `{{ $json.email }}` | `{{ $json.body.email }}` | Dados do webhook estêÂ£o em `.body` |
+| `{{ $json.email }}` | `{{ $json.body.email }}` | Dados do webhook estão em `.body` |
 | `{{ json.field }}` | `{{ $json.field }}` | Faltando prefixo `$` |
 | `$json.field` | `{{ $json.field }}` | Faltando `{{ }}` |
 
-**PadrêÂµes êÂºteis:**
+**Padrões úteis:**
 ```javascript
 // Condicional
-{{ $json.status === 'active' ? 'Sim' : 'NêÂ£o' }}
+{{ $json.status === 'active' ? 'Sim' : 'Não' }}
 
-// Valor padrêÂ£o
+// Valor padrão
 {{ $json.name || 'Desconhecido' }}
 
 // Referenciar outros nodes
@@ -464,25 +460,25 @@ const formatted = now.toFormat('yyyy-MM-dd');
 ## Estrutura de Arquivos
 
 ```
-arckhe-n8n-ps/
-ê¢âÅê¢ââ¬ê¢ââ¬ README.md                          # Este arquivo (portuguêÂªs)
-ê¢âÅê¢ââ¬ê¢ââ¬ README-EN.md                       # VersêÂ£o em inglêÂªs
-ê¢âÅê¢ââ¬ê¢ââ¬ INSTALL.md                         # Guia de instalaêÂ§êÂ£o (portuguêÂªs)
-ê¢âÅê¢ââ¬ê¢ââ¬ INSTALL-EN.md                      # Guia de instalaêÂ§êÂ£o (inglêÂªs)
-ê¢âÅê¢ââ¬ê¢ââ¬ docs-pt/                           # DocumentaêÂ§êÂ£o detalhada em portuguêÂªs
-ê¢âÅê¢ââ¬ê¢ââ¬ examples/
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ README.md                      # Prompts de exemplo
-ê¢ââê¢ââ¬ê¢ââ¬ .claude/
-    ê¢âÅê¢ââ¬ê¢ââ¬ CLAUDE.md                      # ConfiguraêÂ§êÂ£o principal
-    ê¢ââê¢ââ¬ê¢ââ¬ skills/
-        ê¢âÅê¢ââ¬ê¢ââ¬ n8n-workflow-architect/    # 4 arquivos - Planejamento
-        ê¢âÅê¢ââ¬ê¢ââ¬ n8n-workflow-patterns/     # 6 arquivos - PadrêÂµes
-        ê¢âÅê¢ââ¬ê¢ââ¬ n8n-node-configuration/    # 4 arquivos - Config. de nodes
-        ê¢âÅê¢ââ¬ê¢ââ¬ n8n-mcp-tools-expert/      # 5 arquivos - OrientaêÂ§êÂ£o MCP
-        ê¢âÅê¢ââ¬ê¢ââ¬ n8n-code-javascript/       # 6 arquivos - CêÂ³digo JS
-        ê¢âÅê¢ââ¬ê¢ââ¬ n8n-code-python/           # 6 arquivos - CêÂ³digo Python
-        ê¢âÅê¢ââ¬ê¢ââ¬ n8n-expression-syntax/     # 4 arquivos - ExpressêÂµes
-        ê¢ââê¢ââ¬ê¢ââ¬ n8n-validation-expert/     # 4 arquivos - ValidaêÂ§êÂ£o
+n8n-ps/
+├── README.md                          # Este arquivo (português)
+├── README-EN.md                       # Versão em inglês
+├── INSTALL.md                         # Guia de instalação (português)
+├── INSTALL-EN.md                      # Guia de instalação (inglês)
+├── docs-pt/                           # Documentação detalhada em português
+├── examples/
+│   └── README.md                      # Prompts de exemplo
+└── .claude/
+    ├── CLAUDE.md                      # Configuração principal
+    └── skills/
+        ├── n8n-workflow-architect/    # 4 arquivos - Planejamento
+        ├── n8n-workflow-patterns/     # 6 arquivos - Padrões
+        ├── n8n-node-configuration/    # 4 arquivos - Config. de nodes
+        ├── n8n-mcp-tools-expert/      # 5 arquivos - Orientação MCP
+        ├── n8n-code-javascript/       # 6 arquivos - Código JS
+        ├── n8n-code-python/           # 6 arquivos - Código Python
+        ├── n8n-expression-syntax/     # 4 arquivos - Expressões
+        └── n8n-validation-expert/     # 4 arquivos - Validação
 ```
 
 **Total:** 46 arquivos, ~25.000 palavras de expertise n8n
@@ -493,46 +489,46 @@ arckhe-n8n-ps/
 
 ### Preciso do n8n Cloud ou posso usar self-hosted?
 
-Ambos funcionam. Apenas mude `N8N_API_URL` para a URL da sua instêÂ¢ncia.
+Ambos funcionam. Apenas mude `N8N_API_URL` para a URL da sua instância.
 
-### Isso funciona com a EdiêÂ§êÂ£o Community do n8n?
+### Isso funciona com a Edição Community do n8n?
 
-Sim! VocêÂª precisa ter acesso êÂ  API habilitado. Nas variêÂ¡veis de ambiente do seu n8n:
+Sim! Você precisa ter acesso à API habilitado. Nas variáveis de ambiente do seu n8n:
 ```
 N8N_PUBLIC_API_ENABLED=true
 ```
 
 ### O Claude pode ativar workflows?
 
-NêÂ£o. A API do n8n nêÂ£o suporta ativaêÂ§êÂ£o. O Claude vai criar o workflow e dizer para vocêÂª ativêÂ¡-lo na UI.
+Não. A API do n8n não suporta ativação. O Claude vai criar o workflow e dizer para você ativá-lo na UI.
 
 ### E se o Claude cometer um erro?
 
-Workflows sêÂ£o criados inativos. Sempre revise antes de ativar. O Claude tambêÂ©m valida antes de criar.
+Workflows são criados inativos. Sempre revise antes de ativar. O Claude também valida antes de criar.
 
-### Como isso êÂ© diferente dos recursos de IA do n8n?
+### Como isso é diferente dos recursos de IA do n8n?
 
-O n8n tem IA embutida para gerar workflows. O n8n Powerhouse dêÂ¡ ao Claude **expertise profunda** mais **acesso direto êÂ  API**. O Claude pode:
-- Tomar decisêÂµes de arquitetura (n8n vs Python)
-- Aplicar padrêÂµes de produêÂ§êÂ£o (idempotêÂªncia, tratamento de erros)
+O n8n tem IA embutida para gerar workflows. O n8n Powerhouse dá ao Claude **expertise profunda** mais **acesso direto à API**. O Claude pode:
+- Tomar decisões de arquitetura (n8n vs Python)
+- Aplicar padrões de produção (idempotência, tratamento de erros)
 - Debugar problemas complexos
-- Criar workflows que seguem boas prêÂ¡ticas
+- Criar workflows que seguem boas práticas
 
-### Posso adicionar minhas prêÂ³prias skills?
+### Posso adicionar minhas próprias skills?
 
 Sim! Adicione arquivos `.md` em `.claude/skills/nome-da-sua-skill/` e atualize `.claude/CLAUDE.md`.
 
 ---
 
-## ReferêÂªncia das Ferramentas MCP
+## Referência das Ferramentas MCP
 
 <details>
 <summary><strong>Ferramentas de Descoberta</strong></summary>
 
 ```bash
 search_nodes          # Encontrar nodes por palavra-chave
-get_node_essentials   # VisêÂ£o rêÂ¡pida do node (comece aqui)
-get_node_info         # DocumentaêÂ§êÂ£o completa
+get_node_essentials   # Visão rápida do node (comece aqui)
+get_node_info         # Documentação completa
 list_nodes            # Listar por categoria/pacote
 list_ai_tools         # Nodes com capacidade de IA
 ```
@@ -545,8 +541,8 @@ list_ai_tools         # Nodes com capacidade de IA
 ```bash
 n8n_create_workflow          # Criar novo workflow
 n8n_get_workflow             # Obter por ID
-n8n_update_partial_workflow  # AtualizaêÂ§êÂµes incrementais (add/remove nodes)
-n8n_update_full_workflow     # SubstituiêÂ§êÂ£o completa
+n8n_update_partial_workflow  # Atualizações incrementais (add/remove nodes)
+n8n_update_full_workflow     # Substituição completa
 n8n_list_workflows           # Listar todos workflows
 n8n_delete_workflow          # Deletar workflow
 ```
@@ -554,13 +550,13 @@ n8n_delete_workflow          # Deletar workflow
 </details>
 
 <details>
-<summary><strong>Ferramentas de ValidaêÂ§êÂ£o</strong></summary>
+<summary><strong>Ferramentas de Validação</strong></summary>
 
 ```bash
-validate_workflow             # ValidaêÂ§êÂ£o completa do workflow
-validate_node_operation       # ValidaêÂ§êÂ£o de node êÂºnico
-validate_workflow_connections # Verificar apenas conexêÂµes
-validate_workflow_expressions # Verificar apenas expressêÂµes
+validate_workflow             # Validação completa do workflow
+validate_node_operation       # Validação de node único
+validate_workflow_connections # Verificar apenas conexões
+validate_workflow_expressions # Verificar apenas expressões
 n8n_validate_workflow         # Validar por ID do workflow
 ```
 
@@ -571,7 +567,7 @@ n8n_validate_workflow         # Validar por ID do workflow
 
 ```bash
 search_templates       # Pesquisar por palavra-chave
-list_node_templates    # Encontrar templates usando nodes especêÂ­ficos
+list_node_templates    # Encontrar templates usando nodes específicos
 get_template           # Obter JSON completo do workflow
 get_templates_for_task # Templates curados por tipo de tarefa
 ```
@@ -579,12 +575,12 @@ get_templates_for_task # Templates curados por tipo de tarefa
 </details>
 
 <details>
-<summary><strong>Ferramentas de ExecuêÂ§êÂ£o</strong></summary>
+<summary><strong>Ferramentas de Execução</strong></summary>
 
 ```bash
 n8n_trigger_webhook_workflow  # Disparar via webhook
-n8n_list_executions           # HistêÂ³rico de execuêÂ§êÂµes
-n8n_get_execution             # Detalhes da execuêÂ§êÂ£o
+n8n_list_executions           # Histórico de execuções
+n8n_get_execution             # Detalhes da execução
 n8n_health_check              # Verificar conectividade do n8n
 ```
 
@@ -592,17 +588,17 @@ n8n_health_check              # Verificar conectividade do n8n
 
 ---
 
-## ProntidêÂ£o para ProduêÂ§êÂ£o
+## Prontidão para Produção
 
-As skills incluem orientaêÂ§êÂ£o de produêÂ§êÂ£o para:
+As skills incluem orientação de produção para:
 
-| êÂrea | Cobertura |
+| Área | Cobertura |
 |------|-----------|
-| **Observabilidade** | Workflows de erro, log de execuêÂ§êÂ£o, health checks |
-| **IdempotêÂªncia** | Tratamento de duplicatas, verificar-antes-criar, chaves de idempotêÂªncia |
-| **GestêÂ£o de Custos** | Custos de API de IA, cache, seleêÂ§êÂ£o de modelo |
-| **Controle Operacional** | Kill switches, filas de aprovaêÂ§êÂ£o, trilhas de auditoria |
-| **SeguranêÂ§a** | Assinaturas de webhook, tratamento de credenciais, validaêÂ§êÂ£o de entrada |
+| **Observabilidade** | Workflows de erro, log de execução, health checks |
+| **Idempotência** | Tratamento de duplicatas, verificar-antes-criar, chaves de idempotência |
+| **Gestão de Custos** | Custos de API de IA, cache, seleção de modelo |
+| **Controle Operacional** | Kill switches, filas de aprovação, trilhas de auditoria |
+| **Segurança** | Assinaturas de webhook, tratamento de credenciais, validação de entrada |
 
 Veja [production-readiness.md](.claude/skills/n8n-workflow-architect/production-readiness.md) para o checklist completo.
 
@@ -610,44 +606,37 @@ Veja [production-readiness.md](.claude/skills/n8n-workflow-architect/production-
 
 ## Contribuindo
 
-1. FaêÂ§a fork deste repositêÂ³rio
+1. Faça fork deste repositório
 2. Adicione/edite arquivos em `.claude/skills/`
-3. Atualize descriêÂ§êÂµes de skills em `.claude/CLAUDE.md`
+3. Atualize descrições de skills em `.claude/CLAUDE.md`
 4. Envie um PR
 
 ### Estrutura de Skill
 
 Cada skill precisa de:
-- `SKILL.md` - Arquivo principal (carregado quando a skill êÂ© invocada)
-- `README.md` - VisêÂ£o geral legêÂ­vel por humanos
-- Arquivos `.md` adicionais para têÂ³picos detalhados
+- `SKILL.md` - Arquivo principal (carregado quando a skill é invocada)
+- `README.md` - Visão geral legível por humanos
+- Arquivos `.md` adicionais para tópicos detalhados
 
 ---
 
 ## Links
 
-- [DocumentaêÂ§êÂ£o do n8n](https://docs.n8n.io/)
+- [Documentação do n8n](https://docs.n8n.io/)
 - [n8n MCP no npm](https://www.npmjs.com/package/n8n-mcp)
 - [Claude Code](https://claude.ai/claude-code)
-- [DocumentaêÂ§êÂ£o de Skills do Claude Code](https://docs.anthropic.com/en/docs/claude-code/skills)
+- [Documentação de Skills do Claude Code](https://docs.anthropic.com/en/docs/claude-code/skills)
 - [Model Context Protocol](https://modelcontextprotocol.io/)
 
 ---
 
-## LicenêÂ§a
+## Licença
 
-LicenêÂ§a MIT - Use livremente para seus projetos de automaêÂ§êÂ£o.
+Licença MIT - Use livremente para seus projetos de automação.
 
 ---
 
 <p align="center">
-  <strong>ConstruêÂ­do com Claude Code + n8n MCP</strong><br>
-  <em>Transforme conversas em automaêÂ§êÂ£o pronta para produêÂ§êÂ£o</em>
+  <strong>Construído com Claude Code + n8n MCP</strong><br>
+  <em>Transforme conversas em automação pronta para produção</em>
 </p>
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
