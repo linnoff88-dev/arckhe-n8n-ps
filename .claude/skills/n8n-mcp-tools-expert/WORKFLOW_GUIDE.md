@@ -391,5 +391,5 @@ n8n_list_workflows({
 6. Validate frequently (7,841 edit → validate patterns)
 
 **Related**:
-- [SEARCH_GUIDE.md](SEARCH_GUIDE.md) - Find nodes to add
-- [VALIDATION_GUIDE.md](VALIDATION_GUIDE.md) - Validate workflows
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Find nodes to add
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Validate workflows

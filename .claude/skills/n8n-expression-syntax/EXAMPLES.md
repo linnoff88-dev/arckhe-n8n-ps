@@ -480,4 +480,4 @@ Conditions: {{$node["Weather API"].json.properties.shortForecast}}
 
 ---
 
-**Related**: See [COMMON_MISTAKES.md](COMMON_MISTAKES.md) for error examples and fixes.
+**Related**: See [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) for error examples and fixes.

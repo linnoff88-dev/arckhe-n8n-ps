@@ -716,5 +716,5 @@ When accepting a warning, document why:
 **Golden Rule**: If you accept a warning, document WHY.
 
 **Related Files**:
-- **[SKILL.md](SKILL.md)** - Main validation guide
-- **[ERROR_CATALOG.md](ERROR_CATALOG.md)** - Error types and fixes
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - Main validation guide
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - Error types and fixes

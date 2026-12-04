@@ -390,4 +390,4 @@ When expression doesn't work:
 
 ---
 
-**Related**: See [EXAMPLES.md](EXAMPLES.md) for working examples of correct syntax.
+**Related**: See [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) for working examples of correct syntax.

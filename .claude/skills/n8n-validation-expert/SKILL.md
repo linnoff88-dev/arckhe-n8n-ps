@@ -662,8 +662,8 @@ n8n_autofix_workflow({
 
 For comprehensive error catalogs and false positive examples:
 
-- **[ERROR_CATALOG.md](ERROR_CATALOG.md)** - Complete list of error types with examples
-- **[FALSE_POSITIVES.md](FALSE_POSITIVES.md)** - When warnings are acceptable
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - Complete list of error types with examples
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - When warnings are acceptable
 
 ---
 

@@ -600,7 +600,7 @@ As skills incluem orientação de produção para:
 | **Controle Operacional** | Kill switches, filas de aprovação, trilhas de auditoria |
 | **Segurança** | Assinaturas de webhook, tratamento de credenciais, validação de entrada |
 
-Veja [production-readiness.md](.claude/skills/n8n-workflow-architect/production-readiness.md) para o checklist completo.
+Veja [production-readiness.md](https://linnoff88-dev.github.io/arckhe-n8n-ps/) para o checklist completo.
 
 ---
 

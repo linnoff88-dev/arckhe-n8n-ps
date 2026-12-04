@@ -909,5 +909,5 @@ Time-based workflows - 28% have schedule triggers
 5. Deploy when valid
 
 **Related Files**:
-- **[SKILL.md](SKILL.md)** - Configuration workflow and philosophy
-- **[DEPENDENCIES.md](DEPENDENCIES.md)** - Property dependency rules
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - Configuration workflow and philosophy
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - Property dependency rules

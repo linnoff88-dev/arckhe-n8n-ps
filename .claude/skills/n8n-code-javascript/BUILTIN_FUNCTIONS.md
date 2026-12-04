@@ -759,6 +759,6 @@ return [{
 - Hashing: Use crypto module
 
 **See Also**:
-- [SKILL.md](SKILL.md) - Overview
-- [COMMON_PATTERNS.md](COMMON_PATTERNS.md) - Real usage examples
-- [ERROR_PATTERNS.md](ERROR_PATTERNS.md) - Error prevention
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Overview
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Real usage examples
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Error prevention

@@ -595,7 +595,7 @@ return all_items if all_items else [{"json": {"message": "No data"}}]
 - Use n8n nodes for complex operations
 
 **See Also**:
-- [SKILL.md](SKILL.md) - Python Code overview
-- [DATA_ACCESS.md](DATA_ACCESS.md) - Data access patterns
-- [STANDARD_LIBRARY.md](STANDARD_LIBRARY.md) - Available modules
-- [COMMON_PATTERNS.md](COMMON_PATTERNS.md) - Production patterns
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Python Code overview
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Data access patterns
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Available modules
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Production patterns

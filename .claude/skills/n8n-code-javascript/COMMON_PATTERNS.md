@@ -1105,6 +1105,6 @@ return [{json: {report, items: top10}}];
 - Template literals for formatting
 
 **See Also**:
-- [DATA_ACCESS.md](DATA_ACCESS.md) - Data access methods
-- [ERROR_PATTERNS.md](ERROR_PATTERNS.md) - Avoid common mistakes
-- [BUILTIN_FUNCTIONS.md](BUILTIN_FUNCTIONS.md) - Built-in helpers
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Data access methods
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Avoid common mistakes
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Built-in helpers

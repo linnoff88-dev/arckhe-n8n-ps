@@ -13,7 +13,7 @@ Proven architectural patterns for building n8n workflows.
 
 Based on analysis of real workflow usage:
 
-1. **[Webhook Processing](webhook_processing.md)** (Most Common)
+1. **[Webhook Processing](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** (Most Common)
    - Receive HTTP requests → Process → Output
    - Pattern: Webhook → Validate → Transform → Respond/Notify
 
@@ -21,15 +21,15 @@ Based on analysis of real workflow usage:
    - Fetch from REST APIs → Transform → Store/Use
    - Pattern: Trigger → HTTP Request → Transform → Action → Error Handler
 
-3. **[Database Operations](database_operations.md)**
+3. **[Database Operations](https://linnoff88-dev.github.io/arckhe-n8n-ps/)**
    - Read/Write/Sync database data
    - Pattern: Schedule → Query → Transform → Write → Verify
 
-4. **[AI Agent Workflow](ai_agent_workflow.md)**
+4. **[AI Agent Workflow](https://linnoff88-dev.github.io/arckhe-n8n-ps/)**
    - AI agents with tools and memory
    - Pattern: Trigger → AI Agent (Model + Tools + Memory) → Output
 
-5. **[Scheduled Tasks](scheduled_tasks.md)**
+5. **[Scheduled Tasks](https://linnoff88-dev.github.io/arckhe-n8n-ps/)**
    - Recurring automation workflows
    - Pattern: Schedule → Fetch → Process → Deliver → Log
 
@@ -327,11 +327,11 @@ Common workflow patterns:
 
 For comprehensive guidance on each pattern:
 
-- **[webhook_processing.md](webhook_processing.md)** - Webhook patterns, data structure, response handling
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - Webhook patterns, data structure, response handling
 - **[http_api_integration.md](http_api_integration.md)** - REST APIs, authentication, pagination, retries
-- **[database_operations.md](database_operations.md)** - Queries, sync, transactions, batch processing
-- **[ai_agent_workflow.md](ai_agent_workflow.md)** - AI agents, tools, memory, langchain nodes
-- **[scheduled_tasks.md](scheduled_tasks.md)** - Cron schedules, reports, maintenance tasks
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - Queries, sync, transactions, batch processing
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - AI agents, tools, memory, langchain nodes
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - Cron schedules, reports, maintenance tasks
 
 ---
 

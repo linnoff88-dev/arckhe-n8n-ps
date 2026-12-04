@@ -238,5 +238,5 @@ Step 4: Use in Workflow
 
 ## Related
 
-- [VALIDATION_GUIDE.md](VALIDATION_GUIDE.md) - Validate node configs
-- [WORKFLOW_GUIDE.md](WORKFLOW_GUIDE.md) - Use nodes in workflows
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Validate node configs
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Use nodes in workflows

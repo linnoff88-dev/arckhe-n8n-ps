@@ -769,5 +769,5 @@ Schedule → HTTP Request (check feature flag)
 
 **Related**:
 - [http_api_integration.md](http_api_integration.md) - Fetching data on schedule
-- [database_operations.md](database_operations.md) - Scheduled database tasks
-- [webhook_processing.md](webhook_processing.md) - Alternative to scheduling
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Scheduled database tasks
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Alternative to scheduling

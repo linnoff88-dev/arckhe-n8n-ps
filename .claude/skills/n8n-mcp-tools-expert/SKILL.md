@@ -13,9 +13,9 @@ Master guide for using n8n-mcp MCP server tools to build workflows.
 
 n8n-mcp provides **40+ tools** organized into categories:
 
-1. **Node Discovery** → [SEARCH_GUIDE.md](SEARCH_GUIDE.md)
-2. **Configuration Validation** → [VALIDATION_GUIDE.md](VALIDATION_GUIDE.md)
-3. **Workflow Management** → [WORKFLOW_GUIDE.md](WORKFLOW_GUIDE.md)
+1. **Node Discovery** → [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)
+2. **Configuration Validation** → [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)
+3. **Workflow Management** → [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)
 4. **Template Library** - Search and access 2,653 real workflows
 5. **Documentation** - Get tool and node documentation
 
@@ -327,14 +327,14 @@ await n8n_validate_workflow({id: "workflow-id"});
 ## Detailed Guides
 
 ### Node Discovery Tools
-See [SEARCH_GUIDE.md](SEARCH_GUIDE.md) for:
+See [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) for:
 - search_nodes (99.9% success)
 - get_node_essentials vs get_node_info
 - list_nodes by category
 - search_node_properties for specific fields
 
 ### Validation Tools
-See [VALIDATION_GUIDE.md](VALIDATION_GUIDE.md) for:
+See [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) for:
 - Validation profiles explained
 - validate_node_minimal vs validate_node_operation
 - validate_workflow complete structure
@@ -342,7 +342,7 @@ See [VALIDATION_GUIDE.md](VALIDATION_GUIDE.md) for:
 - Handling validation errors
 
 ### Workflow Management
-See [WORKFLOW_GUIDE.md](WORKFLOW_GUIDE.md) for:
+See [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) for:
 - n8n_create_workflow
 - n8n_update_partial_workflow (15 operation types!)
 - Smart parameters (branch, case)
@@ -491,9 +491,9 @@ If API tools unavailable, use templates and validation-only workflows.
 6. n8n_update_partial_workflow → iterate
 
 For details, see:
-- [SEARCH_GUIDE.md](SEARCH_GUIDE.md) - Node discovery
-- [VALIDATION_GUIDE.md](VALIDATION_GUIDE.md) - Configuration validation
-- [WORKFLOW_GUIDE.md](WORKFLOW_GUIDE.md) - Workflow management
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Node discovery
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Configuration validation
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Workflow management
 
 ---
 

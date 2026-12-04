@@ -24,10 +24,10 @@ Invoke this skill when users:
 
 | File | Purpose |
 |------|---------|
-| [SKILL.md](SKILL.md) | Main entry point - decision framework, quick references |
-| [tool-selection-matrix.md](tool-selection-matrix.md) | Detailed n8n vs Python decision criteria |
-| [business-stack-analysis.md](business-stack-analysis.md) | Common SaaS platforms and integration patterns |
-| [production-readiness.md](production-readiness.md) | Pre-launch checklist and operational concerns |
+| [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) | Main entry point - decision framework, quick references |
+| [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) | Detailed n8n vs Python decision criteria |
+| [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) | Common SaaS platforms and integration patterns |
+| [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) | Pre-launch checklist and operational concerns |
 
 ## Integration with Other Skills
 

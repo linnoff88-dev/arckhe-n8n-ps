@@ -796,5 +796,5 @@ get_property_dependencies({
 - Validation errors - Hints about dependencies
 
 **Related Files**:
-- **[SKILL.md](SKILL.md)** - Main configuration guide
-- **[OPERATION_PATTERNS.md](OPERATION_PATTERNS.md)** - Common patterns by node type
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - Main configuration guide
+- **[https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/)** - Common patterns by node type

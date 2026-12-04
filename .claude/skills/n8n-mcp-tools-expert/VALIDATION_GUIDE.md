@@ -373,5 +373,5 @@ validate_workflow({
 - **validate_workflow**: Complete workflow check
 
 **Related**:
-- [SEARCH_GUIDE.md](SEARCH_GUIDE.md) - Find nodes
-- [WORKFLOW_GUIDE.md](WORKFLOW_GUIDE.md) - Build workflows
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Find nodes
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Build workflows

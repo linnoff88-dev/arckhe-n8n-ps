@@ -361,6 +361,6 @@ Warn users when you see these patterns:
 
 ## Related Files
 
-- [tool-selection-matrix.md](tool-selection-matrix.md) - Detailed decision criteria
-- [business-stack-analysis.md](business-stack-analysis.md) - Common SaaS integration guides
-- [production-readiness.md](production-readiness.md) - Pre-launch checklist details
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Detailed decision criteria
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Common SaaS integration guides
+- [https://linnoff88-dev.github.io/arckhe-n8n-ps/](https://linnoff88-dev.github.io/arckhe-n8n-ps/) - Pre-launch checklist details
