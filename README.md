@@ -1,4 +1,4 @@
-[![arckhe-n8n-ps — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-n8n-ps/)
+[![arckhe-n8n-ps — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-n8n-ps/guia/)
 
 # n8n Powerhouse
 
@@ -600,7 +600,7 @@ As skills incluem orientação de produção para:
 | **Controle Operacional** | Kill switches, filas de aprovação, trilhas de auditoria |
 | **Segurança** | Assinaturas de webhook, tratamento de credenciais, validação de entrada |
 
-Veja [production-readiness.md](https://linnoff88-dev.github.io/arckhe-n8n-ps/) para o checklist completo.
+Veja [production-readiness.md](https://linnoff88-dev.github.io/arckhe-n8n-ps/guia/) para o checklist completo.
 
 ---
 

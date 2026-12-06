@@ -595,7 +595,7 @@ The skills include production guidance for:
 | **Operational Control** | Kill switches, approval queues, audit trails |
 | **Security** | Webhook signatures, credential handling, input validation |
 
-See [production-readiness.md](https://linnoff88-dev.github.io/arckhe-n8n-ps/) for the full checklist.
+See [production-readiness.md](https://linnoff88-dev.github.io/arckhe-n8n-ps/guia/) for the full checklist.
 
 ---
 
